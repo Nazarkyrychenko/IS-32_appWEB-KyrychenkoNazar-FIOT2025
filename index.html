@@ -3,37 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bookshop</title>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <link rel="stylesheet" href="Mycss.css" />
+    <title>Bookshop</title>
   </head>
   <body>
     <header>
       <nav>
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="catalog.html">Catalog</a></li>
-          <li>
-            <a href="about.html"
-              >About (опис предметної галузі та бізнес-логіка)</a
-            >
-          </li>
-          <li><a href="contacts.html">Contacts</a></li>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Catalog</a></li>
+          <li><a href="#">Pages</a></li>
+          <li><a href="#">Contacts</a></li>
         </ul>
       </nav>
-
       <div class="logo">
         <h1>BOOKSHOP</h1>
       </div>
-
-      <div class="search">
-        <!-- додано label для доступності -->
-        <label for="search-input" class="visually-hidden">Пошук книг</label>
-        <input id="search-input" type="text" placeholder="Search..." />
-        <button type="button">Пошук</button>
-      </div>
-
       <div class="cart-button">
         <a href="#" class="button">Додати в корзину</a>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Search..." />
       </div>
     </header>
 
@@ -41,12 +32,11 @@
       <section class="hero">
         <h2>Welcome to bookshop</h2>
         <h3>New and used books</h3>
-        <h4>Our categories</h4>
         <p>
           From applied literature to educational resources, we have a lot of
           textbooks to offer you.
         </p>
-        <a href="catalog.html" class="button">View Catalog</a>
+        <a href="#" class="button">View Catalog</a>
       </section>
 
       <section class="news">
@@ -68,80 +58,7 @@
             <h3>New Arrivals: It Ends With Us, Fourth Wing, and more</h3>
           </article>
         </div>
-        <a href="posts.html" class="button">View All Posts</a>
-      </section>
-
-      <!-- Додано таблицю -->
-      <section class="bestsellers">
-        <h2>Top 5 бестселерів</h2>
-        <table border="1" cellpadding="6" cellspacing="0">
-          <thead>
-            <tr>
-              <th>Місце</th>
-              <th>Назва</th>
-              <th>Автор</th>
-              <th>Ціна</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>It Ends With Us</td>
-              <td>Colleen Hoover</td>
-              <td>€12.99</td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>Fourth Wing</td>
-              <td>Author Name</td>
-              <td>€14.50</td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>The Midnight Library</td>
-              <td>Matt Haig</td>
-              <td>€9.99</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-
-      <!-- Додано нумерований список -->
-      <section class="how-to-order">
-        <h2>Як замовити</h2>
-        <ol>
-          <li>Знайдіть книгу в каталозі.</li>
-          <li>Додайте її до корзини.</li>
-          <li>Оформіть замовлення, вказавши доставку і оплату.</li>
-        </ol>
-      </section>
-
-      <!-- Додано форму -->
-      <section class="newsletter-form">
-        <h2>Підписка на новини</h2>
-        <form action="subscribe.php" method="post">
-          <label for="name">Ім'я:</label><br />
-          <input type="text" id="name" name="name" required /><br /><br />
-
-          <label for="email">Електронна пошта:</label><br />
-          <input type="email" id="email" name="email" required /><br /><br />
-
-          <fieldset>
-            <legend>Інтереси (виберіть):</legend>
-            <input
-              type="checkbox"
-              id="fiction"
-              name="interest"
-              value="fiction"
-            />
-            <label for="fiction">Художня література</label><br />
-            <input type="checkbox" id="edu" name="interest" value="edu" />
-            <label for="edu">Навчальна література</label><br />
-          </fieldset>
-          <br />
-
-          <button type="submit">Підписатися</button>
-        </form>
+        <a href="#" class="button">View All Posts</a>
       </section>
     </main>
 
@@ -157,9 +74,9 @@
         <div class="quick-links">
           <h3>Quick links</h3>
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="catalog.html">Catalog</a></li>
-            <li><a href="contacts.html">Contacts</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Catalog</a></li>
+            <li><a href="#">Contacts</a></li>
           </ul>
         </div>
         <div class="gallery">
@@ -171,13 +88,6 @@
           <p>
             Subscribe to our newsletter to stay updated on the latest arrivals
             and offers.
-          </p>
-          <!-- коротке посилання на сторінку з бізнес-логікою -->
-          <p>
-            <a
-              href="https://github.com/Nazarkyrychenko/IS-32_-appRECORD-NazarKyrychenko-FIOT-2025-"
-              >Опис предметної галузі та бізнес-логіки →</a
-            >
           </p>
         </div>
       </div>
