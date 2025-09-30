@@ -1,0 +1,1 @@
+# IS-32_appWEB-KyrychenkoNazar-FIOT2025
